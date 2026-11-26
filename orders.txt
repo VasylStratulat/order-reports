@@ -1,0 +1,6 @@
+1;Olha;Laptop;25000;1;paid
+2;Ivan;Mouse;500;3;new
+3;Olha;Keyboard;1200;2;paid
+bad line
+4;Petro;Monitor;7000;1;cancelled
+5;Ivan;Laptop;25000;1;paid
